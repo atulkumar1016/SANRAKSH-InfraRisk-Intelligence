@@ -1,0 +1,18 @@
+# Large Paimana dataset
+Ph1_Data/Paimana_Data/
+
+# Python environment
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Environment secrets
+.env
+
+# Generated outputs
+results/
+models/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
