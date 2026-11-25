@@ -1,0 +1,9 @@
+[project]
+name = "sanraksh"
+version = "0.1.0"
+description = "Infrastructure Project Cost Overrun and Risk Intelligence Platform"
+requires-python = ">=3.12,<3.13"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

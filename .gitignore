@@ -16,3 +16,7 @@ models/
 
 # Jupyter checkpoints
 .ipynb_checkpoints/
+
+
+# Generated log files
+Ph2_Foundation_&_Setup/logs/*.log

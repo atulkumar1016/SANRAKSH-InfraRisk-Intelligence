@@ -1,0 +1,17 @@
+{
+  "project": {
+    "name": "SANRAKSH",
+    "version": "0.1.0",
+    "description": "Infrastructure Project Cost Overrun and Risk Intelligence Platform"
+  },
+  "environment": {
+    "python_version": "3.12",
+    "timezone": "Asia/Kolkata"
+  },
+  "paths": {
+    "data": "../Ph1_Data",
+    "logs": "logs",
+    "models": "../models",
+    "results": "../results"
+  }
+}
